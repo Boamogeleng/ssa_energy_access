@@ -29,7 +29,7 @@ does Botswana stand?
 | Urban-rural clean cooking gap (percentage points) | 2010 | 2024 | 0 (project benchmark) |
 
 ## Tools
-Stata (cleaning and analysis), Excel and Tableau (in progress development)
+Stata (cleaning and analysis), Excel (scorecard), Tableau (dashboard in development)
 
 ## Data source
 World Bank, World Development Indicators
