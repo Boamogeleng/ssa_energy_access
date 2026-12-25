@@ -40,5 +40,8 @@ World Bank, World Development Indicators
 - Cabo Verde, 2023: minor inconsistency, retained.
 - 2024 electricity: several large one-year jumps, so 2023 is the headline year.
 
+![Scorecard summary] (4_output/scorecard_summary.jpg)
+[Download the workbook](4_output/ssa_scorecard_analysis.xlsx)
+
 ## Project status
 In progress
