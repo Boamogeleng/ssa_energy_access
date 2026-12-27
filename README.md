@@ -1,5 +1,4 @@
 #----------------------------------------------------------------------------------------------
-
 # Access to Electricity and Clean Cooking in Sub-Saharan Africa
 
 **Author:** Boamogeleng Motlhobogwa
